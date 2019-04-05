@@ -8,7 +8,7 @@
 
 ## Software Requirements
 - [x] Use GitHub issues and a GitHub project called “M1” to manage the development of this release of the system.
-- [ ] Use Issue Driven Project Management practices.
+- [x] Use Issue Driven Project Management practices.
 
 ## Home Page requirements
 
